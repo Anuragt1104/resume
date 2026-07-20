@@ -31,5 +31,5 @@ B.Tech, IIT Delhi (2026) · anuragtiwari1104@gmail.com
 
 | Role | What I built | Live |
 |---|---|---|
-| **Alenka Media** — sole developer, digital-signage product line (Jan 2024 – present) | Next.js 14 multi-tenant dashboard + ~25 Cloud Functions, offline-first Flutter Android player, Samsung Tizen TV app — retail/hospitality clients across 4 continents | [alenkamedia.tv](https://alenkamedia.tv) |
+| **Alenka Media** — sole developer, digital-signage product line (Jan 2024 – present) | Next.js 14 multi-tenant dashboard + ~25 Cloud Functions, offline-first Flutter Android player, Samsung Tizen TV app — retail/hospitality clients across 4 continents | [alenkamedia.tv](https://alenkamedia.tv) · [Dashboard](https://alenka-newwebite.vercel.app) · [TV signage player](https://alenka-tizen-signage-nine.vercel.app) |
 | **Svar** — founding member (2023 – 2025) | Speech/audio AI: LLM prompt pipelines (intent parsing, prompt-to-JSON), ASR, TTS; cross-platform Flutter app | [svar.in](https://svar.in) |
